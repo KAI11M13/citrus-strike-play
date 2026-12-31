@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#031e2c">
+<title>橘核突击 · Citrus Strike</title>
+<link rel="icon" href="assets/emblem.svg">
+<link rel="preload" as="image" href="assets/cover.png">
+<style>:root{color-scheme:dark;--fire:#ff671e;--sky:#55f6fc;--edge:clamp(20px,4vw,76px);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:#061e29;color:#fff} *{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;touch-action:none} body,h1,h2,p{margin:0}body{overflow:hidden} [hidden],.defs{display:none!important} button,a{font:inherit;color:inherit;background:none;border:0;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.68em;font-weight:800;letter-spacing:.06em;transition:background .17s,box-shadow .17s,transform .17s,color .17s} button:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:4px} svg{width:1.22em;height:1.22em;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;flex:none} #home,.poster,.embers,#world,#hud,#overlay,#mobile{position:fixed;inset:0;width:100%;height:100%;overflow:hidden} #home{background:#031e2b;display:none} [data-screen=home] #home{display:block} [data-screen=home] :is(#hud,#world){display:none} .poster{background:linear-gradient(0deg,rgba(0,10,23,.54),transparent 16%),linear-gradient(90deg,#00182500 20%,#0018254a 40%,transparent 53%),url("assets/cover.png") 55% 38%/cover} .embers{pointer-events:none} .embers i{position:absolute;background:#ffa044;box-shadow:0 0 6px #fe5218;width:3px;height:3px;animation:drift 6s linear infinite;opacity:0} @keyframes drift{0%{transform:translate(-30px,28px)}20%{opacity:.95}90%{opacity:0}100%{transform:translate(10vw,-17vh) scale(.4)}} header,footer,#controls{display:flex;align-items:center;position:absolute;left:var(--edge);z-index:2} header,#controls{top:clamp(16px,4.5vh,60px);height:clamp(40px,3.32vw,60px)} header{font-size:clamp(21px,1.94vw,43px);letter-spacing:.06em;gap:.34em;font-weight:1000;font-style:italic;text-shadow:1px 1px 1px #fff} header img{width:1.7em;transform:rotate(-9deg)} #controls{left:auto;right:var(--edge);gap:12px;z-index:8} #controls button,.close{height:100%;aspect-ratio:1;padding:0;font-size:clamp(18px,1.35vw,26px);background:#031928bd;backdrop-filter:blur(9px);border:1px solid #ffffff68;border-radius:5px} #controls button:hover,.close:hover,footer a:hover{background:#103346;color:var(--sky);border-color:var(--sky)} #pauseBtn,[data-screen=play] #volume,[data-screen=play] #full{display:none} [data-screen=play] #pauseBtn{display:flex} [data-screen=play] #controls{top:17px;right:18px;height:36px} .hero{position:absolute;left:7.1%;top:48.5%;transform:translateY(-50%);width:min(38vw,72vh);animation:reveal .55s both ease-out} @keyframes reveal{from{opacity:0;transform:translate(-2%,-50%)}} h1{width:100%;line-height:0;filter:drop-shadow(0 .42vw 0 #0118288c)} h1 img{width:100%} .actions{display:flex;gap:3.1%;margin:10% 4.5% 0 0} .primary,.outline{height:clamp(48px,5vw,84px);font-size:clamp(17px,1.53vw,34px);position:relative;isolation:isolate;white-space:nowrap;padding:0 1.35em} .actions .primary{width:55%} .actions .outline{flex:1;font-size:clamp(15px,1.31vw,27px)} .primary{color:#091e27} .primary:before,.outline:before,.outline:after{content:"";position:absolute;inset:0;background:var(--fire);transform:skew(-10deg);z-index:-1;transition:background .16s} .primary:before{clip-path:polygon(0 0,100% 0,100% 78%,93% 100%,0 100%)} .primary i{position:absolute;right:5%;width:6%;height:100%;transform:skew(-10deg);background:#ffb36466;clip-path:polygon(0 0,50% 0,50% 77%,0 85%)} .primary:hover:before{background:#ff9143} .outline:before{background:#cfebf2a6} .outline:after{background:#082433ee;inset:1px} .outline:hover:after{background:#194353} .primary:hover,.outline:hover{transform:translateY(-3px)} button:active{scale:.97} footer{bottom:4.3%;right:var(--edge);justify-content:space-between;font-size:clamp(13px,1.04vw,20px);font-weight:650} .record{display:flex;align-items:center;gap:.7em;letter-spacing:.08em;color:#d0e0e6} .record svg{color:#ffaf4f;font-size:1.18em} .record strong{font:italic 800 1.47em Arial;color:#fff;letter-spacing:.06em;margin-left:.26em} footer a{font-weight:600;padding:.59em .98em;background:#021824a6;border-radius:4px;backdrop-filter:blur(8px)} #world canvas{display:block;width:100%;height:100%} #hud{pointer-events:none} #overlay{z-index:5;display:grid;place-items:center;background:#001621a8;backdrop-filter:blur(8px);overflow:auto;padding:14px} .panel{position:relative;background:linear-gradient(115deg,#0c3445fa,#051e2cf7);border-top:4px solid var(--fire);width:min(520px,94vw);padding:clamp(21px,4vh,42px);box-shadow:0 25px 95px #030f20a3;clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%);animation:in .23s ease-out} @keyframes in{from{transform:translateY(12px);opacity:0}} .close{position:absolute;right:18px;top:18px;height:36px} .tag{color:var(--fire);font:italic 900 14px Arial;letter-spacing:.15em;margin-bottom:7px} .tag:before{content:"";display:inline-block;width:22px;height:11px;transform:skew(-20deg);background:repeating-linear-gradient(90deg,currentColor 0 4px,transparent 4px 7px);margin-right:9px} h2{font-size:clamp(28px,4.1vh,46px);font-weight:1000;font-style:italic} .panel p{font-size:15px;line-height:1.8;color:#d0e1ea;margin:14px 0 22px} .panel button.primary,.panel .outline{height:51px;font-size:17px} .bindings{display:grid;grid-template-columns:1fr 1fr;gap:10px} .bindings>div{display:flex;align-items:center;font-size:14px;gap:12px} .bindings b{font-size:13px;background:#031e29;border:1px solid #caeeff40;min-width:74px;text-align:center;border-radius:3px;padding:5px} .note{border-left:2px solid var(--sky);padding-left:12px} #options{display:flex;gap:15px;flex-wrap:wrap} #choices{display:grid;gap:10px} #choices button{width:100%;background:#18556a66;border:1px solid #55809377;padding:16px;justify-content:flex-start;font-size:17px} #choices button:hover{background:#25768880;border-color:var(--sky)} #choices b{font:italic 900 19px Arial;color:var(--sky)} #choices span{font-weight:500;font-size:14px;color:#d6e4f0;margin-left:auto;letter-spacing:0} #mobile,.touch{display:none} body.coarse .desktop{display:none} body.coarse .touch{display:grid} .coarse[data-screen=play] #mobile{display:block;pointer-events:none} #mobile button,#stick{position:absolute;border:1px solid #fffc;background:#021a2c80;border-radius:50%;width:clamp(47px,12vmin,84px);aspect-ratio:1;font-size:clamp(12px,2vmin,19px);pointer-events:auto} #stick{left:6vw;bottom:9vh;width:clamp(96px,24vmin,165px);background:#0515224f} #stick i{position:absolute;left:30%;top:30%;width:40%;height:40%;border-radius:50%;background:#fffc} #mobile #fireBtn{right:5vw;bottom:11vh;width:clamp(68px,17vmin,130px);background:#f6641bba} #dashBtn{right:calc(5vw + 20vmin);bottom:6vh} #jumpBtn{right:4vw;bottom:calc(11vh + 20vmin)} #pulseBtn{right:calc(6vw + 18vmin);bottom:calc(8vh + 17vmin)} #pulseBtn.ready{background:#12636ce6;box-shadow:0 0 18px #55efff} @media(max-aspect-ratio: 1.35){ .poster{background-position:60% 40%} .hero{left:5%;width:46vw} .actions{font-size:14px} .actions button{padding:0 .9em} } @media(max-aspect-ratio: .88){ .poster{background:linear-gradient(0deg,#001826 3%,#031e2bcb 25%,transparent 62%),url("assets/cover.png") 80% 0/auto 82% no-repeat} .hero{top:auto;left:9%;bottom:13%;width:82%;transform:none;animation:none} h1{width:min(100%,43vh)} .actions{margin:7% 0 0;max-width:420px} .actions button{height:55px} header{filter:drop-shadow(0 1px 6px #000)} .panel{padding:20px} .bindings>div{font-size:12px;gap:6px} .bindings b{min-width:50px} #choices button{font-size:15px;padding:13px 9px;gap:7px} #choices span{font-size:12px} } @media(max-height:530px) and (orientation:landscape){ .hero{width:42vw;top:50%} .actions button{font-size:15px;height:42px;padding:0 .6em} header,#controls{height:32px;font-size:16px} .panel{padding:16px 24px} h2{font-size:24px} .panel p{font-size:13px;margin:6px 0 11px;line-height:1.5} .bindings{gap:5px} .bindings b{padding:3px} #choices button{padding:10px 14px} .panel button.primary,.panel .outline{height:39px;font-size:15px} } </style>
+</head>
+<body data-screen="home">
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><path d="M16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="silent" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M4 14v6h6"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M4 15h5v5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M4 2v20l17-10Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="keys" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="2"/><path d="M5 9h.2m4 0h.2m4 0h.2m4 0h.2M5 12h.2m4 0h.2m4 0h.2m4 0h.2M8 15h8"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0Zm0 2H2q0 7 6 7m10-7h4q0 7-6 7m-4 3v5m-5 1h10"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="M7 7 2 12l5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+</defs></svg>
+<main id="home">
+ <div class="poster"></div><div class="embers"></div>
+ <header><img src="assets/emblem.svg" alt="">橘核突击</header>
+ <section class="hero">
+ <h1><img src="assets/title.svg" alt="Citrus Strike"></h1>
+ <div class="actions">
+ <button id="start" class="primary"><svg><use href="#play"/></svg>开始作战<i></i></button>
+ <button id="guide" class="outline"><svg><use href="#keys"/></svg>操作指南</button>
+ </div>
+ </section>
+ <footer><div class="record"><svg><use href="#cup"/></svg>最高得分<strong id="best">000000</strong></div>
+ </footer>
+</main>
+<div id="world"></div><canvas id="hud"></canvas>
+<div id="controls">
+ <button id="pauseBtn" aria-label="暂停" title="暂停"><svg><use href="#pause"/></svg></button>
+ <button id="volume" aria-label="声音" title="声音 M"><svg><use href="#sound"/></svg></button>
+ <button id="full" aria-label="全屏" title="全屏 F"><svg><use href="#expand"/></svg></button>
+</div>
+<div id="mobile">
+ <div id="stick"><i></i></div>
+ <button id="dashBtn">冲刺</button><button id="jumpBtn">跳跃</button><button id="pulseBtn">脉冲</button><button id="fireBtn">开火</button>
+</div>
+<div id="overlay" hidden>
+ <section class="panel" id="manual" hidden>
+ <button class="close" aria-label="关闭"><svg><use href="#close"/></svg></button>
+ <div class="tag">PILOT MANUAL</div><h2>操作指南</h2>
+ <p>驾驶橘核机甲守住天港，击退五波入侵者并摧毁母舰。每波结束可修复装甲并选择一项强化。</p>
+ <div class="bindings desktop">
+ <div><b>W A S D</b>移动</div><div><b>鼠标</b>瞄准</div>
+ <div><b>左键</b>持续开火</div><div><b>右键</b>精确瞄准</div>
+ <div><b>Shift</b>喷射冲刺</div><div><b>空格</b>跳跃</div>
+ <div><b>E</b>全场脉冲</div><div><b>R</b>换弹</div>
+ <div><b>Q</b>转向最近敌人</div><div><b>Esc / P</b>暂停</div>
+ </div>
+ <div class="bindings touch"><div><b>左摇杆</b>移动</div><div><b>右侧滑动</b>瞄准</div><div><b>按住开火</b>辅助瞄准</div><div><b>双击右侧</b>转向敌人</div></div>
+ <p class="note">命中可充能。脉冲能清除炮弹，重创全场敌人。</p>
+ <button class="primary accept">明白了</button>
+ </section>
+ <section class="panel" id="panel" hidden>
+ <div id="tag" class="tag"></div><h2 id="heading"></h2>
+ <p id="detail"></p><div id="choices"></div><div id="options"></div>
+ </section>
+</div>
+<audio id="music" src="assets/flight.mp3" loop preload="none"></audio>
+<script defer src="player.js"></script></body>
+</html>
